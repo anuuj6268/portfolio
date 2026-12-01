@@ -914,8 +914,7 @@ section {
 .icon-pinterest {
   color: var(--text);
 }
- 
+
 :root[data-theme="light"] .icon-pinterest {
   color: #e60023;
 }
- 
